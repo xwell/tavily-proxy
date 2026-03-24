@@ -1,0 +1,10 @@
+services:
+  tavily-mcp-proxy:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    volumes:
+      - ./keys.json:/app/keys.json:ro
+    restart: unless-stopped

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "free-1",
+    "apiKey": "tvly-your-first-key",
+    "enabled": true
+  },
+  {
+    "id": "free-2",
+    "apiKey": "tvly-your-second-key",
+    "enabled": true
+  }
+]
